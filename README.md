@@ -98,7 +98,7 @@ ipmi_power.bat stop
 Run `ipmi_power.bat` without parameters. The script will prompt you for the desired action:
 
 ```text
-Aktion eingeben (start/stop):
+Enter action (start/stop): 
 ```
 
 After execution, the window stays open with `pause` so you can read the server's response.
