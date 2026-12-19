@@ -66,9 +66,9 @@ It generally works on the following systems:
 2. Open the file with a text editor (e.g., Notepad++ or VS Code) and adjust the three variables at the top:
 
 ```bat
-set "ipmi_user=ADMIN"
-set "ipmi_pass=admin"
-set "ipaddr=192.168.178.171"
+set "ipmi_user=<USERNAME>"
+set "ipmi_pass=<PASSWORD>"
+set "ipaddr=<IP_ADDRESS>"
 ```
 
 ### Customizing power command codes (optional)
